@@ -1,0 +1,4 @@
+/** @type {import('next').NextConfig} */
+/** Placeholder — OG image should be added at public/og-image.jpg (1200×630) */
+
+export {};

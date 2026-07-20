@@ -1,0 +1,9 @@
+export { Footer } from "./Footer";
+export { FooterBrand } from "./FooterBrand";
+export { FooterLinks } from "./FooterLinks";
+export { FooterNewsletter } from "./FooterNewsletter";
+export { FooterContact } from "./FooterContact";
+export { FooterBottom } from "./FooterBottom";
+export { BackToTop } from "./BackToTop";
+export { FooterCTA } from "./FooterCTA";
+export { QuickContactBar } from "./QuickContactBar";
