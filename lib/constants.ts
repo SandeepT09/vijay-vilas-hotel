@@ -37,31 +37,31 @@ export const SITE_SOCIAL = {
 } as const;
 
 /**
- * Desktop navigation — hash anchors until dedicated routes ship.
+ * Desktop navigation — homepage anchors + dedicated experience routes.
  */
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "Rooms", href: "#rooms" },
-  { label: "Dining", href: "#dining" },
-  { label: "Amenities", href: "#amenities" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Wedding", href: "#banquet" },
-  { label: "Kannauj", href: "#destination" },
-  { label: "Contact", href: "#contact" },
+  { label: "Rooms", href: "/rooms" },
+  { label: "Dining", href: "/dining" },
+  { label: "Amenities", href: "/amenities" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Wedding", href: "/banquet" },
+  { label: "Kannauj", href: "/destination" },
+  { label: "Contact", href: "/#contact" },
 ] as const;
 
 /** Full-screen mobile menu */
 export const MOBILE_NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "About", href: "#about" },
-  { label: "Rooms", href: "#rooms" },
-  { label: "Dining", href: "#dining" },
-  { label: "Amenities", href: "#amenities" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Wedding & Events", href: "#banquet" },
-  { label: "Guest Stories", href: "#testimonials" },
-  { label: "Discover Kannauj", href: "#destination" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/about" },
+  { label: "Rooms", href: "/rooms" },
+  { label: "Dining", href: "/dining" },
+  { label: "Amenities", href: "/amenities" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Wedding & Events", href: "/banquet" },
+  { label: "Guest Stories", href: "/testimonials" },
+  { label: "Discover Kannauj", href: "/destination" },
+  { label: "Contact", href: "/#contact" },
 ] as const;
 
 export const CTA_LABEL = "Reserve Your Stay";

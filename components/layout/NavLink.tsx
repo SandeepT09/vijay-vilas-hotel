@@ -26,10 +26,11 @@ export function NavLink({
   size = "desktop",
 }: NavLinkProps) {
   const pathname = usePathname();
+  const hrefPath = href.split("#")[0] || "/";
   const active =
-    href === "/"
-      ? pathname === "/"
-      : pathname === href || pathname.startsWith(`${href}/`);
+    hrefPath === "/"
+      ? pathname === "/" && !href.includes("#")
+      : pathname === hrefPath || pathname.startsWith(`${hrefPath}/`);
 
   if (size === "mobile") {
     return (

@@ -10,6 +10,8 @@ import { cn } from "@/lib/utils";
 type GalleryHorizontalProps = {
   onOpen: (item: GalleryItem) => void;
   className?: string;
+  /** Hide internal heading when parent section already provides one */
+  hideHeader?: boolean;
 };
 
 /**
@@ -18,6 +20,7 @@ type GalleryHorizontalProps = {
 export function GalleryHorizontal({
   onOpen,
   className,
+  hideHeader = false,
 }: GalleryHorizontalProps) {
   const reduceMotion = useReducedMotion();
   const [emblaRef] = useEmblaCarousel({
@@ -29,15 +32,17 @@ export function GalleryHorizontal({
 
   return (
     <div className={cn("relative", className)}>
-      <header className="mx-auto mb-10 max-w-2xl px-4 text-center tablet:px-6">
-        <p className="text-caption text-gold-accent">Cinematic Walk</p>
-        <h3 className="mt-3 font-display text-h2 text-dark text-balance">
-          Drift Through the Property
-        </h3>
-        <p className="mt-3 font-sans text-body text-muted-foreground">
-          Large landscape frames—scroll sideways as if moving through the hotel.
-        </p>
-      </header>
+      {!hideHeader ? (
+        <header className="mx-auto mb-10 max-w-2xl px-4 text-center tablet:px-6">
+          <p className="text-caption text-gold-accent">Cinematic Walk</p>
+          <h3 className="mt-3 font-display text-h2 text-dark text-balance">
+            Drift Through the Property
+          </h3>
+          <p className="mt-3 font-sans text-body text-muted-foreground">
+            Large landscape frames—scroll sideways as if moving through the hotel.
+          </p>
+        </header>
+      ) : null}
 
       <div className="overflow-hidden" ref={emblaRef}>
         <div className="flex gap-4 pl-4 tablet:gap-6 tablet:pl-6 laptop:pl-8">

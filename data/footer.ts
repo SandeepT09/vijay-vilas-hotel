@@ -18,7 +18,7 @@ export const FOOTER_CTA = {
     "Book your stay today and discover premium hospitality, elegant spaces and unforgettable moments.",
   primaryLabel: "Reserve Your Stay",
   secondaryLabel: "Explore Rooms",
-  secondaryHref: "#rooms",
+  secondaryHref: "/rooms",
 } as const;
 
 export type FooterNavLink = {
@@ -29,21 +29,21 @@ export type FooterNavLink = {
 
 export const exploreLinks: FooterNavLink[] = [
   { id: "home", label: "Home", href: "/" },
-  { id: "rooms", label: "Rooms", href: "#rooms" },
-  { id: "dining", label: "Dining", href: "#dining" },
-  { id: "amenities", label: "Amenities", href: "#amenities" },
-  { id: "gallery", label: "Gallery", href: "#gallery" },
-  { id: "wedding", label: "Wedding", href: "#banquet" },
-  { id: "contact", label: "Contact", href: "#contact" },
+  { id: "rooms", label: "Rooms", href: "/rooms" },
+  { id: "dining", label: "Dining", href: "/dining" },
+  { id: "amenities", label: "Amenities", href: "/amenities" },
+  { id: "gallery", label: "Gallery", href: "/gallery" },
+  { id: "wedding", label: "Wedding", href: "/banquet" },
+  { id: "contact", label: "Contact", href: "/#contact" },
 ];
 
 export const experienceLinks: FooterNavLink[] = [
-  { id: "luxury-rooms", label: "Luxury Rooms", href: "#rooms" },
-  { id: "fine-dining", label: "Fine Dining", href: "#dining" },
-  { id: "wedding-events", label: "Wedding Events", href: "#banquet" },
-  { id: "corporate", label: "Corporate Meetings", href: "#banquet" },
-  { id: "family", label: "Family Celebrations", href: "#banquet" },
-  { id: "nearby", label: "Nearby Attractions", href: "#destination" },
+  { id: "luxury-rooms", label: "Luxury Rooms", href: "/rooms" },
+  { id: "fine-dining", label: "Fine Dining", href: "/dining" },
+  { id: "wedding-events", label: "Wedding Events", href: "/banquet" },
+  { id: "corporate", label: "Corporate Meetings", href: "/banquet" },
+  { id: "family", label: "Family Celebrations", href: "/banquet" },
+  { id: "nearby", label: "Nearby Attractions", href: "/destination" },
 ];
 
 export type FooterSocial = {

@@ -1,30 +1,27 @@
 import { Hero } from "@/components/home/Hero";
-import { About } from "@/components/home/about/About";
-import { Rooms } from "@/components/home/rooms/Rooms";
-import { Amenities } from "@/components/home/amenities/Amenities";
-import { Banquet } from "@/components/home/banquet/Banquet";
-import { Dining } from "@/components/home/dining/Dining";
-import { Gallery } from "@/components/home/gallery/Gallery";
-import { Testimonials } from "@/components/home/testimonials/Testimonials";
-import { Destination } from "@/components/home/destination/Destination";
-import { Contact } from "@/components/home/contact/Contact";
+import { HomeAboutPreview } from "@/components/home/HomeAboutPreview";
+import { HomeRoomsPreview } from "@/components/home/HomeRoomsPreview";
+import { HomeAmenitiesPreview } from "@/components/home/HomeAmenitiesPreview";
+import { HomeWeddingDining } from "@/components/home/HomeWeddingDining";
+import { HomeGalleryPreview } from "@/components/home/HomeGalleryPreview";
+import { HomeReviewsPreview } from "@/components/home/HomeReviewsPreview";
+import { HomeContactPreview } from "@/components/home/HomeContactPreview";
 
 /**
- * Homepage — Hero through Concierge Contact.
+ * Homepage — conversion-focused luxury preview.
+ * Full section experiences live on dedicated routes.
  */
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <About />
-      <Rooms />
-      <Amenities />
-      <Banquet />
-      <Dining />
-      <Gallery />
-      <Testimonials />
-      <Destination />
-      <Contact />
+      <HomeAboutPreview />
+      <HomeRoomsPreview />
+      <HomeAmenitiesPreview />
+      <HomeWeddingDining />
+      <HomeGalleryPreview />
+      <HomeReviewsPreview />
+      <HomeContactPreview />
     </>
   );
 }
